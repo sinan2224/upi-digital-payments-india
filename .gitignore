@@ -1,0 +1,19 @@
+# Raw and processed data (re-download raw data via README instructions)
+data/
+
+# Environment variables & secrets
+.env
+
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache & Jupyter checkpoints
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db

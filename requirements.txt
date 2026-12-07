@@ -1,0 +1,16 @@
+# Core data & SQL
+pandas
+duckdb
+pyarrow
+
+# Modeling & forecasting
+scikit-learn
+statsmodels
+
+# Visualization
+matplotlib
+seaborn
+
+# Environment & notebooks
+python-dotenv
+jupyter
